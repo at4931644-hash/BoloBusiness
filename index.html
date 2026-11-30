@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BoloBusiness</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+header {
+  background: #123c35;
+  color: white;
+  padding: 24px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #d1e8df;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+}
+
+/* PREMIUM WELCOME BANNER */
+
+.welcome {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 28px;
+  padding: 28px 30px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #14213d, #087f5b);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(15, 35, 60, 0.14);
+  border-left: 5px solid #d4af37;
+}
+
+.welcome h2 {
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: white !important;
+}
+
+.welcome p {
+  font-size: 15px;
+  color: #d1fae5;
+  line-height: 1.6;
+}
+
+/* PREMIUM DASHBOARD CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff, #f4f8f7);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid #e2eae7;
+  box-shadow: 0 8px 24px rgba(16, 35, 60, 0.07);
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(16, 35, 60, 0.12);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #087f5b, #d4af37);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 14px;
+  font-weight: 650;
+}
+
+.card h2 {
+  font-size: 30px;
+  color: #14213d;
+  font-weight: 800;
+}
+/* PREMIUM VOICE PANEL */
+
+.voice-box {
+  background: linear-gradient(135deg, #101b3c, #087f5b);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  box-shadow: 0 12px 30px rgba(16, 27, 60, 0.16);
+}
+
+.voice-box h2 {
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.voice-box p {
+  color: #d1fae5;
+}
+
+.voice-btn {
+  background: linear-gradient(135deg, #d4af37, #ffe08a);
+  color: #101b3c;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.25);
+}
+
+.voice-btn:hover {
+  background: #ffe08a;
+  transform: translateY(-2px);
+}
+.section {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.section h2 {
+  margin-bottom: 18px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+
+.action-btn {
+  background: #123c35;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #245c50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #e8edf2;
+}
+
+th {
+  color: #64748b;
+}
+
+.empty {
+  color: #64748b;
+  padding: 12px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+
+@media(max-width:600px) {
+  .container {
+    padding: 15px;
+  }
+
+  header {
+    padding: 20px;
+  }
+
+  th, td {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
+/* ===== BOLOBUSINESS PREMIUM THEME ===== */
+
+body {
+  background: #eef3f8;
+  color: #172b3a;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+header {
+  background: linear-gradient(120deg, #101f35, #123c35, #087f68);
+  padding: 28px 5%;
+  box-shadow: 0 5px 20px rgba(15, 35, 55, 0.18);
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 0.4px;
+  font-weight: 750;
+}
+
+header p {
+  color: #c8f5e7;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1180px;
+  padding: 32px 24px;
+}
+
+.welcome h2 {
+  color: #142c40;
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.welcome p {
+  color: #64748b;
+}
+
+.card {
+  border: 1px solid #e2eaf0;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 7px 24px rgba(25, 50, 70, 0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(25, 50, 70, 0.12);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.card h2 {
+  color: #087f68;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.voice-box {
+  background: linear-gradient(125deg, #102c3d, #075b4c, #087f68);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 22px;
+  padding: 32px 25px;
+  box-shadow: 0 12px 30px rgba(5, 70, 60, 0.18);
+}
+
+.voice-box h2 {
+  font-size: 24px;
+}
+
+.voice-box p {
+  color: #d6f5e9;
+}
+
+.voice-btn {
+  background: linear-gradient(120deg, #ffda73, #f6bd42);
+  color: #172b3a;
+  padding: 15px 30px;
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.voice-btn:hover {
+  background: #ffe39a;
+  transform: translateY(-2px);
+}
+
+.section {
+  border: 1px solid #e2eaf0;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 7px 22px rgba(25, 50, 70, 0.06);
+}
+
+.section h2 {
+  color: #142c40;
+  font-size: 21px;
+}
+
+input, select {
+  border: 1px solid #d7e2eb;
+  border-radius: 11px;
+  padding: 14px;
+  background: #fbfdff;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #087f68;
+  box-shadow: 0 0 0 3px rgba(8, 127, 104, 0.12);
+}
+
+.action-btn {
+  background: linear-gradient(120deg, #123c35, #087f68);
+  color: white;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-weight: 650;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.action-btn:hover {
+  background: #087f68;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(8, 127, 104, 0.2);
+}
+
+table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: #f1f6f8;
+  color: #40576a;
+}
+
+td {
+  color: #334b5d;
+}
+
+footer {
+  background: #102c3d;
+  color: #d6e7e8;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+@media(max-width:600px) {
+  .container {
+    padding: 20px 14px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  .welcome h2 {
+    font-size: 22px;
+  }
+
+  .section {
+    padding: 18px;
+  }
+
+  .card {
+    padding: 19px;
+  }
+}
+
+/* PREMIUM DASHBOARD CARDS */
+
+.cards .card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff, #f7fbfd);
+}
+/* INDIVIDUAL DASHBOARD ACCENTS */
+
+.cards .card:nth-child(1)::before {
+  background: #0f9d78;
+}
+
+.cards .card:nth-child(2)::before {
+  background: #d4af37;
+}
+
+.cards .card:nth-child(3)::before {
+  background: #3b82f6;
+}
+
+.cards .card:nth-child(4)::before {
+  background: #8b5cf6;
+}
+.cards .card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #087f68;
+}
+
+.cards .card:nth-child(2)::before {
+  background: #e5a52e;
+}
+
+.cards .card:nth-child(3)::before {
+  background: #4385d8;
+}
+
+.cards .card:nth-child(4)::before {
+  background: #8b65c9;
+}
+
+.cards .card h3 {
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.cards .card h2 {
+  margin-top: 5px;
+  font-size: 32px;
+}
+
+/* BOLOBUSINESS BRAND IDENTITY */
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-mark {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #f6c453, #ffe49b);
+  color: #123c35;
+  font-size: 30px;
+  font-weight: 900;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.brand-info h1 {
+  margin: 0;
+  font-size: 30px;
+  color: white;
+}
+
+.brand-info p {
+  margin-top: 5px;
+  color: #c8f5e7;
+  font-size: 13px;
+}
+
+/* PREMIUM VOICE ASSISTANT */
+
+.voice-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.voice-box::after {
+  content: "🎙️";
+  position: absolute;
+  right: 35px;
+  top: 25px;
+  font-size: 65px;
+  opacity: 0.12;
+}
+
+.voice-box h2 {
+  font-size: 26px;
+  letter-spacing: 0.3px;
+}
+
+.voice-btn {
+  min-width: 210px;
+  font-size: 17px;
+  font-weight: 750;
+  border: 2px solid rgba(255,255,255,0.4);
+}
+
+#voiceStatus {
+  min-height: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+/* PREMIUM SECTION DESIGN */
+
+.section {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  padding: 24px;
+  margin: 22px 0;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.section h2 {
+  color: #14213d;
+  font-size: 21px;
+  font-weight: 750;
+  margin-bottom: 18px;
+}
+
+.section input,
+.section select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d9e1ec;
+  border-radius: 10px;
+  background: #f8fafc;
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.section input:focus,
+.section select:focus {
+  outline: none;
+  border-color: #0f9d78;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(15, 157, 120, 0.12);
+}
+
+.section button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  background: #087f5b;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.section button:hover {
+  background: #066649;
+  transform: translateY(-2px);
+}
+/* PREMIUM TABLE DESIGN */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: #14213d;
+  color: #ffffff;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #edf0f5;
+  color: #334155;
+  font-size: 14px;
+}
+
+tr:hover td {
+  background: #f1f8f6;
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 16px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 10px 8px;
+  }
+}
+/* PREMIUM DASHBOARD CARDS */
+
+.dashboard {
+  gap: 18px;
+}
+
+.dashboard .card {
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  padding: 22px;
+  background: linear-gradient(145deg, #ffffff, #f7fafc);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dashboard .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.11);
+}
+
+.dashboard .card h3 {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dashboard .card p {
+  color: #14213d;
+  font-size: 27px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+/* PREMIUM BUTTON EFFECTS */
+
+button {
+  transition: all 0.2s ease;
+  letter-spacing: 0.2px;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(15, 157, 120, 0.35);
+  outline-offset: 3px;
+}
+
+/* SMOOTH PAGE EXPERIENCE */
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #0f9d78;
+  color: #ffffff;
+}
+/* FINAL RESPONSIVE POLISH */
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-info h1 {
+    font-size: 23px;
+  }
+
+  .voice-box {
+    padding: 22px 16px;
+  }
+
+  .voice-btn {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .section {
+    margin: 14px 0;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .section h2 {
+    font-size: 19px;
+  }
+}
+.brand-logo {
+  width: 190px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
+header {
+  background: linear-gradient(135deg, #101b3c, #073f3b, #101b3c);
+  padding: 22px 30px;
+  border-radius: 18px;
+  border: 1px solid #c9a646;
+  box-shadow: 0 8px 25px rgba(10, 25, 50, 0.2);
+}
+
+.brand-logo {
+  width: 220px;
+  height: 75px;
+  object-fit: contain;
+  background: transparent;
+  mix-blend-mode: normal;
+}
+/* PREMIUM WELCOME SCREEN */
+
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #101b3c, #064e45, #101b3c);
+  color: white;
+  padding: 25px;
+}
+
+.welcome-content {
+  max-width: 600px;
+  width: 100%;
+  padding: 45px 25px;
+  border: 1px solid #c9a646;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.07);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.welcome-logo {
+  width: 230px;
+  max-width: 85%;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+.welcome-content h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.welcome-content p {
+  color: #d1fae5;
+  margin-bottom: 30px;
+}
+
+.welcome-content h3 {
+  color: #f5d477;
+  margin-bottom: 25px;
+}
+
+.welcome-content button {
+  background: linear-gradient(135deg, #d4af37, #f5d477);
+  color: #101b3c;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.welcome-content small {
+  display: block;
+  margin-top: 25px;
+  color: #d4af37;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .welcome-content h1 {
+    font-size: 25px;
+  }
+
+  .welcome-content {
+    padding: 35px 18px;
+  }
+}
+/* CENTER VOICE ASSISTANT */
+
+.voice-box {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 30px auto;
+  display: block;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+<div class="welcome-screen" id="welcomeScreen">
+  <div class="welcome-content">
+
+    <img src="bolobusiness-logo.png"
+         alt="BoloBusiness"
+         class="welcome-logo">
+
+    <h1>Welcome to BoloBusiness</h1>
+
+    <p>Your Smart Voice-First Business Assistant</p>
+
+    <h3>नमस्ते दुकानदार जी! 🙏</h3>
+
+    <button onclick="document.getElementById('welcomeScreen').style.display='none'">
+      Enter Dashboard →
+    </button>
+
+    <small>Bolo • Manage • Grow</small>
+
+  </div>
+</div>
+
+<header>
+  <div class="brand-row">
+    <img src="bolobusiness-logo.png"
+     alt="BoloBusiness Logo"
+     class="brand-logo">
+    <div class="brand-info">
+      <h1>BoloBusiness</h1>
+      <p>Your Smart Voice-First Business Assistant</p>
+    </div>
+  </div>
+</header>
+
+
+<div class="container">
+
+  <div class="welcome">
+    <h2>Namaste, Dukandaar! 🙏</h2>
+    <p>Manage your shop with your voice.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Today's Sales / आज की बिक्री</h3>
+      <h2 id="sales">₹0</h2>
+    </div>
+
+    <div class="card">
+      <h3>Khata / उधार</h3>
+      <h2 id="credit">₹0</h2>
+    </div>
+
+    <div class="card">
+      <h3>Transactions / लेन-देन</h3>
+      <h2 id="transactions">0</h2>
+    </div>
+
+    <div class="card">
+      <h3>Inventory / सामान</h3>
+      <h2 id="stockCount">0</h2>
+    </div>
+
+  </div>
+
+  <div class="voice-box">
+    <h2>🎤 Bolo, Main Sun Raha Hoon!</h2>
+    <p>Speak in Hindi or English to manage your shop.</p>
+
+    <button class="voice-btn" onclick="startVoice()">
+      🎙️ बोलकर बताओ
+    </button>
+
+    <p id="voiceStatus">Ready to listen</p>
+  </div>
+
+  <div class="section">
+    <h2>📝 Quick Sale Entry</h2>
+
+    <input id="saleAmount" type="number"
+      placeholder="Sale amount in ₹">
+
+    <button class="action-btn" onclick="addSale()">
+      Save Sale
+    </button>
+  </div>
+
+  <div class="section">
+    <h2>🤝 Customer Khata Entry</h2>
+
+    <input id="customerName" type="text"
+      placeholder="Customer name">
+
+    <input id="creditAmount" type="number"
+      placeholder="Credit amount in ₹">
+
+    <button class="action-btn" onclick="addCredit()">
+      Save Khata
+    </button>
+    <button class="action-btn" onclick="collectPayment()">
+  Receive Payment / भुगतान प्राप्त करें
+</button>
+  </div>
+
+ <div class="section">
+  <h2>📦 Add Inventory</h2>
+
+  <input id="itemName" type="text"
+    placeholder="Item name">
+
+  <input id="itemQty" type="number"
+    placeholder="Quantity">
+
+  <input id="itemPrice" type="number"
+    placeholder="Price (₹)">
+
+  <button class="action-btn" onclick="addStock()">
+    Add Item
+  </button>
+</div>
+  <div class="section">
+    <h2>📋 Recent Transactions</h2>
+
+    <table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Amount</th>
+      <th>Type</th>
+      <th>Date</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+
+  <tbody id="transactionList">
+    <tr>
+      <td colspan="5" class="empty">
+        No transactions yet.
+      </td>
+    </tr>
+  </tbody>
+</table>
+  <div class="section">
+   <h2>📦 Inventory List</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Quantity</th>
+      <th>Price</th>
+    </tr>
+  </thead>
+
+  <tbody id="inventoryList">
+    <tr>
+      <td colspan="3" class="empty">
+        No items added yet.
+      </td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+
+</div>
+
+<footer>
+  BoloBusiness | Made for India's small shopkeepers ❤️
+</footer>
+
+<script>
+let totalSales = 0;
+let totalCredit = 0;
+let totalTransactions = 0;
+
+let inventory = [];
+let records = [];
+
+function saveData() {
+  const businessData = {
+    totalSales: totalSales,
+    totalCredit: totalCredit,
+    totalTransactions: totalTransactions,
+    inventory: inventory,
+    records: records
+  };
+
+  localStorage.setItem(
+    "boloBusinessData",
+    JSON.stringify(businessData)
+  );
+}
+
+function loadData() {
+  const savedData = localStorage.getItem("boloBusinessData");
+
+  if (savedData) {
+    const data = JSON.parse(savedData);
+
+    totalSales = data.totalSales || 0;
+    totalCredit = data.totalCredit || 0;
+    totalTransactions = data.totalTransactions || 0;
+    inventory = data.inventory || [];
+    records = data.records || [];
+
+    renderRecords();
+    renderInventory();
+    updateDashboard();
+  }
+}
+function updateDashboard() {
+  document.getElementById("sales").innerText =
+    "₹" + totalSales;
+
+  document.getElementById("credit").innerText =
+    "₹" + totalCredit;
+
+  document.getElementById("transactions").innerText =
+    totalTransactions;
+
+  document.getElementById("stockCount").innerText =
+    inventory.length;
+}
+
+function addSale() {
+  let amount = Number(
+    document.getElementById("saleAmount").value
+  );
+
+  if (amount <= 0) {
+    alert("Please enter a valid sale amount.");
+    return;
+  }
+
+  totalSales += amount;
+  totalTransactions++;
+
+  records.push({
+    detail: "Sale",
+    amount: amount,
+    type: "Sale"
+  });
+
+  renderRecords();
+  updateDashboard();
+  saveData();
+
+  document.getElementById("saleAmount").value = "";
+}
+
+function addCredit() {
+  let name = document.getElementById("customerName").value;
+  let amount = Number(
+    document.getElementById("creditAmount").value
+  );
+
+  if (!name || amount <= 0) {
+    alert("Enter customer name and amount.");
+    return;
+  }
+
+  totalCredit += amount;
+  totalTransactions++;
+
+  records.push({
+  detail: name,
+  amount: amount,
+  type: "Khata",
+  date: new Date().toLocaleDateString("en-IN"),
+  time: new Date().toLocaleTimeString("en-IN")
+});
+
+  renderRecords();
+  updateDashboard();
+  saveData();
+
+  document.getElementById("customerName").value = "";
+  document.getElementById("creditAmount").value = "";
+}
+
+function collectPayment() {
+  let name = document.getElementById("customerName").value.trim();
+  let amount = Number(
+    document.getElementById("creditAmount").value
+  );
+
+  if (!name || amount <= 0) {
+    alert("Enter customer name and payment amount.");
+    return;
+  }
+
+  let customerBalance = records.reduce(function(total, record) {
+    if (record.detail.trim().toLowerCase() === name.toLowerCase() &&
+        record.type === "Khata") {
+      return total + Number(record.amount);
+    }
+
+    if (record.detail.trim().toLowerCase() === name.toLowerCase() &&
+        record.type === "Payment") {
+      return total - Number(record.amount);
+    }
+
+    return total;
+  }, 0);
+
+  if (amount > customerBalance) {
+    alert(name + " का इतना बकाया उपलब्ध नहीं है।");
+    return;
+  }
+
+  totalCredit -= amount;
+  totalTransactions++;
+
+ records.push({
+  detail: name,
+  amount: amount,
+  type: "Payment",
+  date: new Date().toLocaleDateString("en-IN"),
+  time: new Date().toLocaleTimeString("en-IN")
+});
+
+  renderRecords();
+  updateDashboard();
+  saveData();
+
+  speakAnswer(name + " से " + amount +
+    " रुपये का भुगतान प्राप्त हुआ।");
+
+  document.getElementById("customerName").value = "";
+  document.getElementById("creditAmount").value = "";
+}
+
+function addStock() {
+  let name = document.getElementById("itemName").value;
+  let qty = Number(document.getElementById("itemQty").value);
+  let price = Number(document.getElementById("itemPrice").value);
+
+  if (!name || qty <= 0 || price <= 0) {
+    alert("Enter valid item name, quantity and price.");
+    return;
+  }
+
+  inventory.push({
+    name: name,
+    qty: qty,
+    price: price
+  });
+
+  checkLowStockAlert({ name: name, qty: qty });
+
+  renderInventory();
+  updateDashboard();
+  saveData();
+
+  document.getElementById("itemName").value = "";
+  document.getElementById("itemQty").value = "";
+  document.getElementById("itemPrice").value = "";
+}
+
+  
+
+function renderRecords() {
+  let list = document.getElementById("transactionList");
+
+  list.innerHTML = "";
+
+  records.slice().reverse().forEach(function(record) {
+    let row = document.createElement("tr");
+
+    row.innerHTML =
+      "<td>" + record.detail + "</td>" +
+      "<td>₹" + record.amount + "</td>" +
+      "<td>" + record.type + "</td>" +
+      "<td>" + (record.date || "-") + "</td>" +
+      "<td>" + (record.time || "-") + "</td>";
+
+    list.appendChild(row);
+  });
+}
+
+ function renderInventory() {
+  let list = document.getElementById("inventoryList");
+
+  list.innerHTML = "";
+
+  inventory.forEach(function(item) {
+    let row = document.createElement("tr");
+
+    row.innerHTML =
+      "<td>" + item.name + "</td>" +
+      "<td>" + item.qty + "</td>" +
+      "<td>₹" + (item.price || 0) + "</td>";
+
+    list.appendChild(row);
+
+    if (item.qty <= 5) {
+      row.style.backgroundColor = "#fff0f0";
+      row.style.color = "red";
+    }
+  });
+}
+ function speakAnswer(message) {
+  let status = document.getElementById("voiceStatus");
+
+  window.speechSynthesis.cancel();
+
+  let speech = new SpeechSynthesisUtterance(message);
+  speech.lang = "hi-IN";
+  speech.rate = 0.9;
+  speech.volume = 1;
+  speech.pitch = 1;
+
+  let voices = window.speechSynthesis.getVoices();
+  let hindiVoice = voices.find(v => v.lang.startsWith("hi"));
+
+  if (hindiVoice) {
+    speech.voice = hindiVoice;
+  }
+
+  speech.onstart = function() {
+    status.innerText = "बोल रहा हूँ: " + message;
+  };
+
+  speech.onerror = function(event) {
+    status.innerText = "Voice Error: " + event.error;
+    console.log("Speech Error:", event.error);
+  };
+
+  setTimeout(() => {
+    window.speechSynthesis.speak(speech);
+  }, 200);
+}
+function checkLowStockAlert(item) {
+  if (Number(item.qty) <= 5) {
+    let message = item.name +
+      " का स्टॉक कम है। कृपया नया सामान मंगवाएं।";517
+
+    document.getElementById("voiceStatus").innerText = message;
+
+    let speech = new SpeechSynthesisUtterance(message);
+    speech.lang = "hi-IN";
+    speech.rate = 0.9;
+
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(speech);
+  }
+}
+
+function startVoice() {
+  let status = document.getElementById("voiceStatus");
+
+  if (!("webkitSpeechRecognition" in window) &&
+      !("SpeechRecognition" in window)) {
+    status.innerText =
+      "Voice recognition is not supported in this browser.";
+    return;
+  }
+
+  let SpeechRecognition =
+    window.SpeechRecognition ||
+    window.webkitSpeechRecognition;
+
+  let recognition = new SpeechRecognition();
+
+  recognition.lang = "hi-IN";
+  recognition.continuous = false;
+  recognition.interimResults = false;
+
+  status.innerText = "Listening... बोलिए!";
+
+recognition.onresult = function(event) {
+  let text = event.results[0][0].transcript.toLowerCase();
+
+  status.innerText = "You said: " + text;
+if (text.includes("की हिस्ट्री") ||
+    text.includes("का हिसाब बताओ") ||
+    text.includes("का पूरा हिसाब")) {
+
+  let customerMatch = text.match(/(.+?)\s+(?:की हिस्ट्री|का हिसाब)/);
+  let customerName = customerMatch ? customerMatch[1].trim() : "";
+
+  if (!customerName) {
+    speakAnswer("ग्राहक का नाम नहीं मिला।");
+    return;
+  }
+
+  let history = records.filter(function(record) {
+    return String(record.detail || "").trim().toLowerCase() ===
+      customerName.toLowerCase() &&
+      (record.type === "Khata" || record.type === "Payment");
+  });
+
+  if (history.length === 0) {
+    speakAnswer(customerName + " की कोई हिस्ट्री नहीं मिली।");
+    return;
+  }
+
+  let report = history.map(function(record) {
+  let action = record.type === "Khata"
+    ? "उधार लिया"
+    : "भुगतान किया";
+
+  let dateTime = record.date && record.time
+    ? " तारीख " + record.date + " समय " + record.time
+    : " पुरानी एंट्री";
+
+  return customerName + " ने " +
+    record.amount + " रुपये " +
+    action + dateTime;
+});
+
+status.innerText = report.join("\n");
+speakAnswer(report.join("। "));
+return;
+    }
+
+// Voice Query: All Customers Khata Report
+if (text.includes("सभी ग्राहकों") ||
+    text.includes("सबका बकाया") ||
+    text.includes("सभी का उधार")) {
+
+  let customerNames = [];
+
+  records.forEach(function(record) {
+    if (record.type === "Khata" && record.detail) {
+      let name = record.detail.trim();
+
+      if (!customerNames.some(function(existing) {
+        return existing.toLowerCase() === name.toLowerCase();
+      })) {
+        customerNames.push(name);
+      }
+    }
+  });
+
+  let report = [];
+
+  customerNames.forEach(function(name) {
+    let balance = records.reduce(function(total, record) {
+      if (String(record.detail || "").trim().toLowerCase() === name.toLowerCase()) {
+        if (record.type === "Khata") return total + Number(record.amount);
+        if (record.type === "Payment") return total - Number(record.amount);
+      }
+      return total;
+    }, 0);
+
+    if (balance > 0) {
+      report.push(name + " का बकाया " + balance + " रुपये");
+    }
+  });
+
+  if (report.length === 0) {
+    status.innerText = "किसी ग्राहक का बकाया नहीं है।";
+    speakAnswer("किसी ग्राहक का बकाया नहीं है।");
+  } else {
+    status.innerText = report.join("\n");
+    speakAnswer("सभी ग्राहकों का बकाया। " + report.join("। "));
+  }
+
+  return;
+}
+// Voice Query: Customer Khata
+if (text.includes("का कितना बकाया") ||
+    text.includes("का कितना उधार") ||
+    text.includes("का बकाया कितना")) {
+
+  let customerMatch = text.match(/(.+?)\s+का/);
+  let customerName = customerMatch ? customerMatch[1].trim() : "";
+
+  if (!customerName) {
+    speakAnswer("ग्राहक का नाम नहीं मिला।");
+    return;
+  }
+
+  let balance = records.reduce(function(total, record) {
+    if (record.detail.trim().toLowerCase() === customerName.toLowerCase() &&
+        record.type === "Khata") {
+      return total + Number(record.amount);
+    }
+
+    if (record.detail.trim().toLowerCase() === customerName.toLowerCase() &&
+        record.type === "Payment") {
+      return total - Number(record.amount);
+    }
+
+    return total;
+  }, 0);
+
+  speakAnswer(customerName + " का कुल बकाया " + balance + " रुपये है।");
+  return;
+}
+// Voice Query: Total Credit
+if (text.includes("कितना उधार") ||
+    text.includes("कुल उधार") ||
+    text.includes("उधार कितना") ||
+    text.includes("उधर कितना") ||
+    text.includes("कुल बकाया") ||
+    text.includes("बकाया") ||
+    text.includes("credit")) {
+
+  speakAnswer("कुल बकाया उधार " + totalCredit + " रुपये है।");
+  return;
+}
+// Voice Add Credit
+if (text.includes("उधार लिया") ||
+    text.includes("उधार दे दिया") ||
+    text.includes("उधार दिया")) {
+
+  let amountMatch = text.match(/\d+/);
+  let nameMatch = text.match(/^(.+?)\s+ने\s+\d+/);
+
+  if (!nameMatch || !amountMatch) {
+    speakAnswer("ग्राहक का नाम या रकम नहीं मिली।");
+    return;
+  }
+
+  document.getElementById("customerName").value =
+    nameMatch[1].trim();
+
+  document.getElementById("creditAmount").value =
+    Number(amountMatch[0]);
+
+  addCredit();
+  return;
+}
+
+// Voice Add Stock with Price
+if (text.includes("स्टॉक में डालो") ||
+    text.includes("स्टॉक में जोड़ो") ||
+    text.includes("जोड़ो") ||
+    text.includes("add stock")) {
+
+  let numbers = text.match(/\d+/g);
+
+  if (!numbers || numbers.length < 2) {
+    speakAnswer("सामान की मात्रा और कीमत दोनों बताइए।");
+    return;
+  }
+
+  let qty = Number(numbers[0]);
+  let price = Number(numbers[1]);
+
+  let itemName = text
+    .replace(numbers[0], "")
+    .replace(numbers[1], "")
+    .replace(/स्टॉक में डालो|स्टॉक में जोड़ो|जोड़ो|add stock|किलो|kg|लीटर|liter|लिटर|रुपये|रुपया|रुपए|कीमत|price|में/gi, "")
+    .trim();
+
+  if (!itemName || qty <= 0 || price <= 0) {
+    speakAnswer("सामान का नाम, मात्रा और सही कीमत बताइए।");
+    return;
+  }
+
+  inventory.push({
+    name: itemName,
+    qty: qty,
+    price: price
+  });
+
+  renderInventory();
+  updateDashboard();
+  saveData();
+
+  speakAnswer(itemName + " की " + qty + " मात्रा और " + price + " रुपये कीमत के साथ स्टॉक में जोड़ दिया गया है।");
+  return;
+}
+
+// Voice Update Existing Stock
+if (text.includes("और जोड़ो") ||
+    text.includes("और जोड़ दो") ||
+    text.includes("कम करो") ||
+    text.includes("घटा दो")) {
+
+let qtyMatch = text.match(/\d+/) ||
+               text.match(/(एक|दो|तीन|चार|पाँच|पांच|छह|सात|आठ|नौ|दस)/);
+
+let qty = 0;
+
+if (qtyMatch) {
+  let numberWords = {
+    "एक": 1, "दो": 2, "तीन": 3, "चार": 4,
+    "पाँच": 5, "पांच": 5, "छह": 6,
+    "सात": 7, "आठ": 8, "नौ": 9, "दस": 10
+  };
+
+  qty = Number(qtyMatch[0]) || numberWords[qtyMatch[0]] || 0;
+}
+
+  let isDecrease = text.includes("कम करो") ||
+                   text.includes("घटा दो");
+
+  let item = inventory.find(function(i) {
+    return text.includes(i.name);
+  });
+
+  if (!item || qty <= 0) {
+    speakAnswer("सामान का नाम या मात्रा नहीं मिली।");
+    return;
+  }
+
+  if (isDecrease) {
+    if (item.qty < qty) {
+      speakAnswer("इतना सामान स्टॉक में उपलब्ध नहीं है।");
+      return;
+    }
+    item.qty -= qty;
+    checkLowStockAlert(item);
+  } else {
+    item.qty += qty;
+  }
+
+  renderInventory();
+  updateDashboard();
+  saveData();
+
+  let message = item.name + " की नई मात्रा " + item.qty + " हो गई है।";
+
+if (item.qty <= 5) {
+  message += " सावधान! " + item.name +
+    " का स्टॉक कम है। कृपया नया सामान मंगवाएं।";
+}
+
+speakAnswer(message);
+  return;
+}
+
+// Voice Query: Inventory Details
+if (text.includes("स्टॉक") ||
+    text.includes("सामान कितना") ||
+    text.includes("inventory") ||
+    text.includes("इन्वेंटरी") ||
+    text.includes("कितने आइटम") ||
+    text.includes("सामान के नाम")) {
+
+  if (inventory.length === 0) {
+    speakAnswer("आपकी इन्वेंटरी खाली है। अभी कोई सामान नहीं जोड़ा गया है।");
+    return;
+  }
+
+  let stockDetails = inventory.map(function(item) {
+    return item.name + " " + item.qty;
+  }).join(", ");
+
+  let answer = "आपके स्टॉक में कुल " +
+    inventory.length + " सामान हैं। " +
+    "सामान और उनकी मात्रा है: " + stockDetails;
+
+  speakAnswer(answer);
+  return;
+}
+
+
+
+    status.innerText = "You said: " + text;
+
+// Voice Payment Collection
+if (text.includes("चुका दिए") ||
+    text.includes("चुका दिया") ||
+    text.includes("दे दिए") ||
+    text.includes("दे दिया") ||
+    text.includes("जमा कर दिए") ||
+    text.toLowerCase().includes("payment received")) {
+
+  let paymentAmount = text.match(/\d+/);
+  let customerMatch = text.match(/(.+?)\s*ने/);
+
+  if (!paymentAmount || !customerMatch) {
+    speakAnswer("ग्राहक का नाम या भुगतान की रकम नहीं मिली।");
+    return;
+  }
+
+  document.getElementById("customerName").value =
+    customerMatch[1].trim();
+
+  document.getElementById("creditAmount").value =
+    Number(paymentAmount[0]);
+
+  collectPayment();
+  return;
+}
+
+    let amountMatch = text.match(/\d+/) || text.match(/(एक|दो|तीन|चार|पाँच|पांच|दस|बीस|पचास|सौ|हजार)/);
+
+    if (!amountMatch) {
+      status.innerText +=
+        " | Amount not detected. Please use Quick Entry.";
+      return;
+    }
+
+    let amount = Number(amountMatch[0]);
+
+    if (text.includes("उधार") ||
+    text.toLowerCase().includes("credit")) {
+
+  let customerMatch = text.match(/(.+?)\s*को/);
+  let customerName = customerMatch ? customerMatch[1].trim() : "";
+
+  document.getElementById("creditAmount").value = amount;
+
+  if (customerName) {
+    document.getElementById("customerName").value = customerName;
+    status.innerText = customerName + " के ₹" + amount +
+      " उधार की जानकारी भर दी गई है। अब Add Credit दबाएं।";
+  } else {
+    status.innerText = "Customer name नहीं मिला। कृपया नाम भरें।";
+  }
+
+  return;
+}
+
+    if (text.includes("बिक्री") ||
+        text.includes("बेचा") ||
+        text.includes("सेल") ||
+        text.toLowerCase().includes("sale")) {
+      totalSales += amount;
+      totalTransactions++;
+
+      records.push({
+        detail: "Voice Sale",
+        amount: amount,
+        type: "Sale"
+      });
+
+      renderRecords();
+      updateDashboard();
+      saveData();
+
+      status.innerText =
+        "₹" + amount + " की बिक्री save हो गई!";
+      return;
+    }
+
+    status.innerText +=
+      " | Command not understood. Try: आज 500 रुपये की बिक्री हुई";
+  };
+
+  recognition.onerror = function(event) {
+    status.innerText =
+      "Voice error: " + event.error;
+  };
+
+  recognition.onend = function() {
+    if (status.innerText === "Listening... बोलिए!") {
+      status.innerText = "Listening stopped.";
+    }
+  };
+
+  recognition.start();
+}
+
+loadData();
+updateDashboard();
+</script>
+
+</body>
+</html>
